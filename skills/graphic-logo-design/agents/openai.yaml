@@ -1,0 +1,4 @@
+interface:
+  display_name: "Graphic and Logo Design"
+  short_description: "Art direction, graphics, logos, and editable handoff"
+  default_prompt: "Use $graphic-logo-design to create or refine a graphic or logo from my brief, with deliberate typography and composition, appropriate editable output, and visual review."

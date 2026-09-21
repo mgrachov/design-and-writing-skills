@@ -1,0 +1,4 @@
+interface:
+  display_name: "Copywriting and Content"
+  short_description: "Clear copy and content shaped around audience and voice"
+  default_prompt: "Use $copywriting-content to write or refine copy for my audience and medium, preserving facts and voice and asking only questions that materially affect the result."
