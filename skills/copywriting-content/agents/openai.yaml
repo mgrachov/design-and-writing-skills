@@ -1,4 +1,4 @@
 interface:
-  display_name: "Copywriting and Content"
-  short_description: "Clear copy and content shaped around audience and voice"
-  default_prompt: "Use $copywriting-content to write or refine copy for my audience and medium, preserving facts and voice and asking only questions that materially affect the result."
+  display_name: "Копирайтинг и контент"
+  short_description: "Ясные тексты с учётом аудитории, фактов и голоса"
+  default_prompt: "Используй $copywriting-content, чтобы написать или улучшить текст для моей аудитории и канала, сохранив факты и голос автора и задав только вопросы, которые существенно влияют на результат."
